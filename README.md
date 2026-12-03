@@ -20,7 +20,7 @@ I take repetitive admin off UK practices and small teams: enquiry capture and ro
 
 **In production:** a pipeline for Cainelli Bebidas that writes supplier invoices into their Tiny ERP against a 5,222-product catalogue. Early on it created about 60 duplicate products; I traced the root cause, fixed it with a local catalogue index and anti-duplicate locks, and published the post-mortem.
 
-Diagnosis → 7-day sprint → care plan. Start with the [free 40-second diagnosis](https://lookadev.com/en/diagnose).
+Diagnosis → 7-day sprint → care plan. Start with the [free 3-minute diagnosis](https://lookadev.com/en/diagnose).
 
 ---
 
@@ -30,8 +30,8 @@ Diagnosis → 7-day sprint → care plan. Start with the [free 40-second diagnos
 your session into a summary; lcc moves spent tool outputs to a local stash, keeps every message
 byte for byte, and gives any removed output back with `recall`.
 
-Across 266 of my long Claude Code sessions: **median 22.7% fewer tokens, best 65%, 0 messages lost**,
-offline, exact token counts. CLI, MCP server and Claude Code plugin. MIT.
+Across all 299 of my long Claude Code sessions (100+ messages each, 36.3 M tokens): **median 21.8% fewer tokens (middle half 15%–31%, best 65%), 0 messages lost**,
+offline, exact token counts ([evidence](https://github.com/lucasmartins-ai/lcc/blob/main/docs/EVIDENCE.md)). CLI, MCP server and Claude Code plugin. MIT.
 
 <a href="https://github.com/lucasmartins-ai/lcc"><img src="https://raw.githubusercontent.com/lucasmartins-ai/lcc/main/demos/stash.gif" alt="lcc measuring a Claude Code session, compacting it with the stashed mode, and recalling a removed file read" width="760"></a>
 
@@ -67,7 +67,7 @@ Each of these is a system I designed and built — a business problem turned int
 | **[LookaBerry](https://github.com/lucasmartins-ai/lookaberry)** | Cold outreach burns time and gets leads ignored | An autonomous GTM system that ranks leads in-database (pgvector), enriches with 0 LLM tokens, and sequences outreach with anti-ban guardrails |
 | **[AI Reception](https://github.com/lucasmartins-ai/ai-reception-lite)** | Small businesses lose leads after the first enquiry | An AI receptionist that captures, classifies and qualifies enquiries, then hands hot leads to a human |
 | **[LookaCrawler](https://github.com/lucasmartins-ai/lookacrawler)** | Web pages waste thousands of tokens for AI agents | A token-optimized crawler that strips >73% of HTML noise and exposes a native MCP server |
-| **[lcc](https://github.com/lucasmartins-ai/lcc)** | Prompt context is bloated and expensive | A local-first context compiler that cuts agent sessions (median −22.7% over 266 real Claude Code sessions, offline) while keeping every message byte for byte, with an audit receipt |
+| **[lcc](https://github.com/lucasmartins-ai/lcc)** | Prompt context is bloated and expensive | A local-first context compiler that cuts agent sessions (median −21.8% across 299 long Claude Code sessions, offline; [evidence](https://github.com/lucasmartins-ai/lcc/blob/main/docs/EVIDENCE.md)) while keeping every message byte for byte, with an audit receipt |
 | **[OpsCommand](https://github.com/lucasmartins-ai/ops-command-lite)** | Operations data is scattered and unreadable | An accessible operations dashboard that turns scattered KPIs into a single command view |
 
 ---
